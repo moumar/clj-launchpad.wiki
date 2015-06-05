@@ -27,6 +27,11 @@ In the newly created directory there is a `project.clj`. Open it and add `clj-la
   :profiles {:uberjar {:aot :all}})
 ```
 
+Now fire up a reply
+
+```sh
+> lein repl
+```
 
 [leiningen]: http://leiningen.org/
 [clojars/clj-launchpad]: https://clojars.org/clj-launchpad
