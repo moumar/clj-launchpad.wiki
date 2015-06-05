@@ -11,6 +11,16 @@ The `name` argument is optional and defaults to `Launchpad`.
 (def lpad (open "Launchpad Mini"))
 ```
 
+### `(reset lpad)`
+
+> reset the launchpad, i.e. turn all lights off
+
+#### Example
+
+```clojure
+(reset lpad)
+```
+
 ### `(close lpad)`
 
 > close the launchpad device
