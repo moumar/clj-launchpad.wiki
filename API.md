@@ -10,3 +10,13 @@ The `name` argument is optional and defaults to `Launchpad`.
 ```clojure
 (def lpad (open "Launchpad Mini"))
 ```
+
+### `(close lpad)`
+
+> close the launchpad device
+
+#### Example
+
+```clojure
+(close lpad)
+```
