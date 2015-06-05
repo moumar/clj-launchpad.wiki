@@ -27,7 +27,7 @@ In the newly created directory there is a `project.clj`. Open it and add `clj-la
   :profiles {:uberjar {:aot :all}})
 ```
 
-Now fire up a reply
+Plug in your Launchpad and fire up a repl.
 
 ```sh
 > lein repl
