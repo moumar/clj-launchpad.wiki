@@ -21,6 +21,16 @@ The `name` argument is optional and defaults to `Launchpad`.
 (reset lpad)
 ```
 
+### `(clear-grid lpad)`
+
+> clear the launchpad grid, the border buttons.
+
+#### Example
+
+```clojure
+(clear-grid lpad)
+```
+
 ### `(close lpad)`
 
 > close the launchpad device
