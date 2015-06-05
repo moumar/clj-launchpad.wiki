@@ -41,7 +41,8 @@ nil
 clj-launchpad-demo.core=> (def lpad (open))
 ```
 
-The `lpad` Var can be used to control the Launchpad. See the [API][] page for details on what you can do with it.
+The `lpad` Var can be used to control the Launchpad. See the [API][api] page for details on what you can do with it.
 
 [leiningen]: http://leiningen.org/
 [clojars/clj-launchpad]: https://clojars.org/clj-launchpad
+[api]: https://github.com/moumar/clj-launchpad/wiki/API
