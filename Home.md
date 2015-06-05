@@ -9,6 +9,7 @@ We will use [leiningen][] start a demo project. The following command creates a 
 
 ```sh
 > lein new app clj-launchpad-demo
+Generating a project called clj-launchpad-demo based on the 'app' template.
 ``` 
 
 [leiningen]: http://leiningen.org/
