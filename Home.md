@@ -12,4 +12,21 @@ We will use [leiningen][] start a demo project. The following command creates a 
 Generating a project called clj-launchpad-demo based on the 'app' template.
 ``` 
 
+In the newly created directory there is a `project.clj`. Open it and add `clj-launchpad` as a dependency. Check [Clojars][clojars/clj-launchpad] for the latest version. Modify the `project.clj` to suit your needs.
+
+```clojure
+(defproject clj-launchpad-demo "0.1.0-SNAPSHOT"
+  :description "FIXME: write description"
+  :url "http://example.com/FIXME"
+  :license {:name "Eclipse Public License"
+            :url "http://www.eclipse.org/legal/epl-v10.html"}
+  :dependencies [[org.clojure/clojure "1.6.0"]
+                 [clj-launchpad "0.1.0]]
+  :main ^:skip-aot clj-launchpad-demo.core
+  :target-path "target/%s"
+  :profiles {:uberjar {:aot :all}})
+```
+
+
 [leiningen]: http://leiningen.org/
+[clojars/clj-launchpad]: https://clojars.org/clj-launchpad
