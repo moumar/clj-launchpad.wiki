@@ -33,5 +33,13 @@ Plug in your Launchpad and fire up a repl.
 > lein repl
 ```
 
+Require `clj-launchpad` and `open` a connection to your Launchpad.
+
+```clojure
+clj-launchpad-demo.core=> (require '[clj-launchpad :refer :all])
+nil
+clj-launchpad-demo.core=> (def lpad (open))
+```
+
 [leiningen]: http://leiningen.org/
 [clojars/clj-launchpad]: https://clojars.org/clj-launchpad
