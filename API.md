@@ -7,6 +7,7 @@ This page describes the API for `clj-launchpad`
 The `name` argument is optional and defaults to `Launchpad`.
 
 #### Example
+
 ```clojure
 (def lpad (open "Launchpad Mini"))
 ```
@@ -31,7 +32,7 @@ The `name` argument is optional and defaults to `Launchpad`.
 (clear-grid lpad)
 ```
 
-### (test-leds [lpad intensity])
+### `(test-leds [lpad intensity])`
 
 > lights all the leds in one command
 
