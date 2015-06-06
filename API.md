@@ -57,7 +57,7 @@ color description is a combination of the following possible values:
 * `:red :green :orange`
 * `:flashing`
 
-#### Examples
+#### Example
 
 ```clojure
 (draw-grid lpad 1 2 :green :medium :flashing) 
