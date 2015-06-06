@@ -44,6 +44,24 @@ The `name` argument is optional and defaults to `Launchpad`.
 (test-leds)
 ```
 
+### `(draw-grid [lpad x y & color-description])`
+
+> set a cell grid on or off. 
+
+x can be 0 to 8 inclusive (8 is for the top buttons)
+y can be 0 to 8 inclusive (8 is for the most right buttons)
+color description is a combination of the following possible values: 
+* `:off` 
+* `:low :medium :high`
+* `:red :green :orange`
+* `:flashing`
+
+#### Examples
+
+```clojure
+(draw-grid lpad 1 2 :green :medium :flashing) 
+```
+
 ### `(close lpad)`
 
 > close the launchpad device
