@@ -31,7 +31,7 @@ The `name` argument is optional and defaults to `Launchpad`.
 (clear-grid lpad)
 ```
 
-### (test-leds [intensity])
+### (test-leds [lpad intensity])
 
 > lights all the leds in one command
 
