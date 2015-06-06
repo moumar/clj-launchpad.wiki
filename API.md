@@ -31,6 +31,19 @@ The `name` argument is optional and defaults to `Launchpad`.
 (clear-grid lpad)
 ```
 
+### (test-leds [intensity])
+
+> lights all the leds in one command
+
+`intensity` can take the values `:low`, `:medium` and `:high`. It is optional and defaults to `:high`
+
+#### Example
+
+```clojure
+(test-leds :medium)
+(test-leds)
+```
+
 ### `(close lpad)`
 
 > close the launchpad device
