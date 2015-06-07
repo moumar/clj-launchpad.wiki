@@ -63,6 +63,16 @@ color description is a combination of the following possible values:
 (draw-grid lpad 1 2 :green :medium :flashing) 
 ```
 
+### `(on-key-pressed [lpad callback]`
+
+> Define a callback function when the grid is pressed.
+
+The callback should take 3 parameters: `x`, `y`, `pressed?`
+
+* `x` the column of the button pressed
+* `y` the row of the button pressed
+* `pressed?` if the button is pressed
+
 ### `(close lpad)`
 
 > close the launchpad device
