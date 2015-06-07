@@ -84,6 +84,14 @@ The callback should take 3 parameters: `x`, `y`, `pressed?`
 * `y` the row of the button pressed
 * `pressed?` if the button is pressed
 
+#### Example
+
+```clojure
+(on-grid-pressed lpad (fn [x y pressed?] (do
+  (draw-grid lpad x y :high)
+  (draw-grid lpad y x :high))))
+```
+
 ### `(close lpad)`
 
 > close the launchpad device
