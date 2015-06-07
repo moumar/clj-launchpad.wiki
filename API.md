@@ -1,5 +1,16 @@
 This page describes the API for `clj-launchpad`
 
+### `(midi-device-names [])`
+
+> returns names of available Midi devices, usable with the open function
+
+#### Example
+
+```clojure
+(def names (midi-device-names))
+(open (nth names 0))
+```
+
 ### `(open [name])`
 
 > find the launchpad by name in the available midi devices and return a launchpad object suitable for the calls of this library.
