@@ -74,7 +74,7 @@ color description is a combination of the following possible values:
 (draw-grid lpad 1 2 :green :medium :flashing) 
 ```
 
-### `(on-key-pressed [lpad callback]`
+### `(on-grid-pressed [lpad callback]`
 
 > Define a callback function when the grid is pressed.
 
