@@ -35,7 +35,7 @@ The `name` argument is optional and defaults to `Launchpad`.
 
 ### `(clear-grid lpad)`
 
-> clear the launchpad grid, the border buttons.
+> clear the launchpad grid, i.e. turn of all regular buttons, leave the border buttons alone.
 
 #### Example
 
