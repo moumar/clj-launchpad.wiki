@@ -1,6 +1,6 @@
 Welcome to the clj-launchpad wiki!
 
-Usage
+Usage [![Clojars Project](http://clojars.org/clj-launchpad/latest-version.svg)](http://clojars.org/clj-launchpad)
 -----
 
 Starting out with `clj-launchpad` is fairly easy. We will walk you through a basic scenario that you can adopt to your needs.
@@ -12,7 +12,7 @@ We will use [leiningen][] start a demo project. The following command creates a 
 Generating a project called clj-launchpad-demo based on the 'app' template.
 ``` 
 
-In the newly created directory there is a `project.clj`. Open it and add `clj-launchpad` as a dependency. Check [Clojars][clojars/clj-launchpad] for the latest version [![Clojars Project](http://clojars.org/clj-launchpad/latest-version.svg)](http://clojars.org/clj-launchpad). Modify the `project.clj` to suit your needs.
+In the newly created directory there is a `project.clj`. Open it and add `clj-launchpad` as a dependency. Check [Clojars][clojars/clj-launchpad] for the latest version. Modify the `project.clj` to suit your needs.
 
 ```clojure
 (defproject clj-launchpad-demo "0.1.0-SNAPSHOT"
