@@ -76,13 +76,13 @@ color description is a combination of the following possible values:
 
 ### `(on-grid-pressed [lpad callback]`
 
-> Define a callback function when the grid is pressed.
+> Define a callback function when the grid is pressed and released.
 
 The callback should take 3 parameters: `x`, `y`, `pressed?`
 
 * `x` the column of the button pressed
 * `y` the row of the button pressed
-* `pressed?` if the button is pressed
+* `pressed?` `true` if the button is pressed, `false` if it is released.
 
 #### Example
 
