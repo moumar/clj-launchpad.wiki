@@ -107,7 +107,7 @@ The callbacks should take 3 parameters: `x`, `y`, `pressed?`
 ```clojure
 (def register (create-press-register lpad))
 
-(register (fn [x y pressed?] (if pressed? (draw-grid x y :red)))
+(register (fn [x y pressed?] (if pressed? (draw-grid lpad x y :red)))
 ```
 
 ### `(close lpad)`
