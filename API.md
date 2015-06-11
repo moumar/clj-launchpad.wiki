@@ -74,7 +74,7 @@ color description is a combination of the following possible values:
 (draw-grid lpad 1 2 :green :medium :flashing) 
 ```
 
-### _`(on-grid-pressed [lpad callback]`_
+### ~~`(on-grid-pressed [lpad callback]`~~
 
 *deprecated, use `create-press-register`*
 
