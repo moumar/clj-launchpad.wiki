@@ -74,7 +74,7 @@ color description is a combination of the following possible values:
 (draw-grid lpad 1 2 :green :medium :flashing) 
 ```
 
-### `(on-grid-pressed [lpad callback]`
+### `(on-grid-pressed [lpad callback]` *deprecated, use `create-press-register`*
 
 > Define a callback function when the grid is pressed and released.
 
@@ -90,6 +90,24 @@ The callback should take 3 parameters: `x`, `y`, `pressed?`
 (on-grid-pressed lpad (fn [x y pressed?] (do
   (draw-grid lpad x y :high)
   (draw-grid lpad y x :high))))
+```
+
+### `(create-press-register [lpad])`
+
+> "Creates a function that can register multiple callbacks for grid presses
+
+The callbacks should take 3 parameters: `x`, `y`, `pressed?`
+
+* `x` the column of the button pressed
+* `y` the row of the button pressed
+* `pressed?` `true` if the button is pressed, `false` if it is released.
+
+#### Example
+
+```clojure
+(def register (create-press-register lpad))
+
+(register (fn [x y pressed?] (if pressed? (draw-grid x y :red)))
 ```
 
 ### `(close lpad)`
