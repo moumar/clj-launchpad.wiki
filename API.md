@@ -96,7 +96,7 @@ The callback should take 3 parameters: `x`, `y`, `pressed?`
 
 ### `(create-press-register [lpad])`
 
-> "Creates a function that can register multiple callbacks for grid presses
+> Creates a function that can register multiple callbacks for grid presses
 
 The callbacks should take 3 parameters: `x`, `y`, `pressed?`
 
