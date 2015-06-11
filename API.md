@@ -23,7 +23,7 @@ The `name` argument is optional and defaults to `Launchpad`.
 (def lpad (open "Launchpad Mini"))
 ```
 
-### `(reset lpad)`
+### `(reset [lpad])`
 
 > reset the launchpad, i.e. turn all lights off
 
@@ -33,7 +33,7 @@ The `name` argument is optional and defaults to `Launchpad`.
 (reset lpad)
 ```
 
-### `(clear-grid lpad)`
+### `(clear-grid [lpad])`
 
 > clear the launchpad grid, i.e. turn of all regular buttons, leave the border buttons alone.
 
@@ -74,7 +74,7 @@ color description is a combination of the following possible values:
 (draw-grid lpad 1 2 :green :medium :flashing) 
 ```
 
-### ~~`(on-grid-pressed [lpad callback]`~~
+### ~~`(on-grid-pressed [lpad callback])`~~
 
 *deprecated, use `create-press-register`*
 
@@ -112,7 +112,7 @@ The callbacks should take 3 parameters: `x`, `y`, `pressed?`
 (register (fn [x y pressed?] (if pressed? (draw-grid lpad x y :red)))
 ```
 
-### `(close lpad)`
+### `(close [lpad])`
 
 > close the launchpad device
 
