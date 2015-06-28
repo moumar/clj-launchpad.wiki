@@ -96,7 +96,9 @@ The callback should take 3 parameters: `x`, `y`, `pressed?`
 
 ### `(create-press-register [lpad])`
 
-> Creates a function that can register multiple callbacks for grid presses
+> returns a registry to register and unregister callbacks for grid presses
+
+The registry is a map with two keys, `:register` and `:unregister`. These keys reference functions to register and unregister callbacks. The example demonstrates how to use the registry.
 
 The callbacks should take 3 parameters: `x`, `y`, `pressed?`
 
@@ -107,9 +109,14 @@ The callbacks should take 3 parameters: `x`, `y`, `pressed?`
 #### Example
 
 ```clojure
-(def register (create-press-register lpad))
+(def registry (create-press-register lpad))
 
-(register (fn [x y pressed?] (if pressed? (draw-grid lpad x y :red)))
+((registry :register) (fn [x y pressed?] (if pressed? (draw-grid lpad x y :red)))
+
+(defn mirror [x y pressed?] (if pressed? (draw-grid lpad y x :red))
+((registry :register) mirror)
+((registry :unregister) mirror)
+
 ```
 
 ### `(close [lpad])`
